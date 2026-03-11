@@ -1,15 +1,14 @@
-'use client'
 import React from 'react';
 import './CareerTimeline.css';
-import careerEn from '@/messages/career.en.json';
-import careerSk from '@/messages/career.sk.json';
-import { useSearchParams } from 'next/navigation';
 
-const CareerTimeline: React.FC = () => {
-  const searchParams = useSearchParams();
-  const lang = searchParams.get('lang') === 'sk' ? 'sk' : 'en';
-  const messages = lang === 'sk' ? careerSk : careerEn;
+interface CareerTimelineProps {
+  messages: {
+    sectionTitle: string
+    items: { year: string; title: string; description: string }[]
+  }
+}
 
+const CareerTimeline: React.FC<CareerTimelineProps> = ({ messages }) => {
   return (
     <section className="career-timeline">
       <h2 className="timeline-title">{messages.sectionTitle}</h2>
@@ -30,4 +29,4 @@ const CareerTimeline: React.FC = () => {
   );
 };
 
-export default CareerTimeline; 
+export default CareerTimeline;

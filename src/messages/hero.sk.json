@@ -1,12 +1,15 @@
 {
   "greeting": "Ahoj - som Daniel Cok",
-  "role": ["FULLSTACK VÝVOJÁR", "SLOVENSKÝ HACKER", "SOLOPRENEUR"],
-  "subtitle": "Tvorím inovatívne riešenia pre skutočné problémy",
-  "hireMe": "Najmi ma",
+  "role": ["AI PODNIKATEĽ", "FULLSTACK VÝVOJÁR", "ZAKLADATEĽ 3 AI PLATFORIEM"],
+  "subtitle": "Budujem SmartLex, Prebi a BeRelevant - 3 AI platformy, ktoré riešia reálne problémy firiem na Slovensku a v zahraničí",
+  "hireMe": "Spolupracujme",
   "linkedin": "LinkedIn profil",
+  "altText": "Daniel Cok - AI podnikateľ, Slovensko",
+  "hireMeAria": "Spojte sa so mnou",
+  "linkedinAria": "Zobraziť LinkedIn profil",
   "selectTheme": "Vyberte tému",
   "themeLight": "Svetlá",
   "themeDark": "Tmavá",
   "themeAqua": "Aqua",
   "themeRetro": "Retro"
-} 
+}

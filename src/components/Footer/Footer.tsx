@@ -88,7 +88,7 @@ const Footer = () => {
           </div>
           <div className="flex items-center gap-2 text-tertiary-content text-sm mt-2">
             <span className="font-medium">{t.location}:</span>
-            <span>{lang === 'sk' ? 'Nitra, Slovensko' : 'Nitra, Slovakia'}</span>
+            <span>{t.locationValue}</span>
           </div>
         </div>
       </div>

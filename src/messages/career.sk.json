@@ -2,29 +2,29 @@
   "sectionTitle": "Kariérna chronológia",
   "items": [
     {
+      "year": "2023 - súčasnosť",
+      "title": "Zakladateľ & CEO - 3 AI platformy",
+      "description": "Mladí programátori s.r.o. & VAYBR s.r.o.\nZaložil a budujem 3 AI platformy: SmartLex (AI právny asistent používaný 150+ právnikmi, 91% presnosť), Prebi (AI hlasový asistent pre firmy, 4.8/5 hodnotenie) a BeRelevant (GEO platforma pre AI viditeľnosť, spustenie Q2 2026). Tiež vediem Mladí Programátori - učím 1200+ detí programovanie."
+    },
+    {
       "year": "NOV 2024 - súčasnosť",
-      "title": "Medior developer",
-      "description": "Well code a.s.\nVyvíjal som platformu MyHero, ktorá umožňuje zákazníkom objednať si personalizované pozdravy. Navrhol a postavil som platformu s použitím React Native pre mobilný frontend a Node.js pre backend, čo zabezpečilo plynulý používateľský zážitok a efektívne doručovanie obsahu."
+      "title": "Full Stack Developer",
+      "description": "onsemi (ON Semiconductor)\nFull-stack vývoj s modernými technológiami vrátane React, Node.js a TypeScript."
     },
     {
       "year": "JAN 2024 - NOV 2024",
-      "title": "Medior developer",
-      "description": "Well code a.s.\nVyvíjal som AI-poháňané predikčné modely pre športové výsledky, zamerané na tipérov. Platforma bola postavená modernými technológiami – Next.js/NodeJS + React s TypeScriptom. https://ai-tips.eu/en"
+      "title": "Medior Developer",
+      "description": "Well code a.s.\nVývoj AI predikčných modelov a platforiem pomocou Next.js, Node.js, React s TypeScriptom."
     },
     {
       "year": "SEP 2022 - SEP 2023",
-      "title": "Medior full stack developer",
-      "description": "ON Semiconductor Slovakia, a.s., Bratislava\nProjekt cloud monitoringu v Node.js a Reacte. Zodpovedal som za návrh a vývoj backend API v Node.js."
+      "title": "Medior Full Stack Developer",
+      "description": "ON Semiconductor Slovakia, a.s., Bratislava\nProjekt cloud monitoringu v Node.js a Reacte. Návrh a vývoj backend API."
     },
     {
-      "year": "NOV 2021 - APR 2022",
-      "title": "Junior full stack developer",
-      "description": "ASData group, s.r.o., Nitra\nFull stack vývojár v PHP, používal som framework Laravel."
-    },
-    {
-      "year": "OCT 2020 - NOV 2021",
-      "title": "Junior back-end developer",
-      "description": "NIKE Slovakia s. r. o., Bratislava\nJunior back-end vývojár. Práca s PHP – Nette, Symfony."
+      "year": "2020 - 2022",
+      "title": "Junior Developer",
+      "description": "Nike Slovakia & ASData group\nFull-stack vývoj v PHP (Laravel, Nette, Symfony) a JavaScripte. E-commerce a enterprise riešenia."
     },
     {
       "year": "2018 - 2024",
@@ -32,4 +32,4 @@
       "description": "Softvérové inžinierstvo\nSlovenská technická univerzita v Bratislave."
     }
   ]
-} 
+}

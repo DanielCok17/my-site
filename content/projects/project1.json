@@ -1,11 +1,14 @@
 {
   "priority": 0,
-  "title_en": "AI Legal Assistant",
-  "title_sk": "AI Právny Asistent",
-  "shortDescription_en": "A professional AI-powered legal assistant for Slovak and EU law. Provides precise legal analysis based on up-to-date legislation, court rulings, and expert commentaries. Built with Node.js, Next.js, Qdrant, and LangChain.",
-  "shortDescription_sk": "Profesionálny AI právny asistent pre slovenské a európske právo. Poskytuje presné právne analýzy na základe aktuálnej legislatívy, súdnych rozhodnutí a odborných komentárov. Vytvorené pomocou Node.js, Next.js, Qdrant a LangChain.",
-  "cover": "/Screenshot 2025-05-17 at 01.46.19.png",
-  "livePreview": "https://caplak.sk/",
-  "type": "Main Project ⭐",
-  "siteAge": "Live"
+  "title_en": "SmartLex - AI Legal Assistant",
+  "title_sk": "SmartLex - AI Právny Asistent",
+  "shortDescription_en": "AI assistant for Slovak lawyers and legal teams. Analyzes legal questions and identifies relevant laws and case law in seconds. 25,000+ laws, 30,000+ court decisions, 91% accuracy validated by lawyers. Used by 150+ legal professionals across Slovakia.",
+  "shortDescription_sk": "AI asistent pre slovenských právnikov a právne tímy. Analyzuje právne otázky a identifikuje relevantné zákony a judikatúru v priebehu sekúnd. 25 000+ zákonov, 30 000+ súdnych rozhodnutí, 91% presnosť validovaná právnikmi. Používa 150+ právnych profesionálov na Slovensku.",
+  "cover": "/smartlex.png",
+  "livePreview": "https://smartlex.sk/",
+  "type": "AI Platform",
+  "siteAge_en": "Live",
+  "siteAge_sk": "Naživo",
+  "trust_en": "150+ lawyers, 91% accuracy",
+  "trust_sk": "150+ právnikov, 91% presnosť"
 }

@@ -2,21 +2,12 @@
 
 import { MsgIcon, PhoneIcon } from '@/utils/icons'
 import ContactForm from './ContactForm'
-import { useSearchParams } from 'next/navigation'
-import { useEffect, useState } from 'react'
-import { getTranslations } from '@/utils/i18n'
 
-const ContactSection = () => {
-  const searchParams = useSearchParams()
-  const lang = searchParams.get('lang') === 'sk' ? 'sk' : 'en'
-  const [t, setT] = useState<any>(null)
+interface ContactSectionProps {
+  t: any
+}
 
-  useEffect(() => {
-    getTranslations('contact', lang).then(setT)
-  }, [lang])
-
-  if (!t) return null // Loader
-
+const ContactSection = ({ t }: ContactSectionProps) => {
   return (
     <section
       id="contact"

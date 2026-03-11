@@ -4,9 +4,6 @@ import useRotatingAnimation from '@/hooks/useRotatingAnimation'
 import Image from 'next/image'
 import { HeroImage } from '../../utils/images'
 import Ellipse from './Ellipse'
-import { useSearchParams } from 'next/navigation'
-import { useEffect, useState } from 'react'
-import { getTranslations } from '@/utils/i18n'
 
 declare global {
   interface Window {
@@ -14,37 +11,33 @@ declare global {
   }
 }
 
-const Hero = () => {
-  const searchParams = useSearchParams()
-  const lang = searchParams.get('lang') === 'sk' ? 'sk' : 'en'
-  const [t, setT] = useState<any>(null)
+interface HeroProps {
+  t: any
+  lang: string
+}
+
+const Hero = ({ t }: HeroProps) => {
   const ellipseRef = useRotatingAnimation()
-
-  useEffect(() => {
-    getTranslations('hero', lang).then(setT)
-  }, [lang])
-
   const role = useRoleSwitcher({ roles: t?.role || [] })
-  if (!t) return null
 
   return (
     <section className="bg-primary bg-small-glow bg-small-glow-position md:bg-large-glow-position lg:bg-large-glow min-h-[calc(dvh-4rem)] bg-no-repeat">
-      <div className="mx-auto grid max-w-[1200px] grid-cols-1 items-center gap-4 px-4 pt-12 pb-10 md:grid-cols-2 lg:p-4">
+      <div className="mx-auto grid max-w-[1200px] grid-cols-1 items-center gap-4 px-4 pt-16 pb-12 md:grid-cols-2 lg:py-8 lg:px-4">
         <div className="flex min-h-48 flex-col justify-between lg:min-h-56 lg:max-w-[33.75rem]">
           <h1>
-            <span className="text-neutral mb-2 block text-3xl font-bold">{t.greeting}</span>
-            <span className="text-accent block text-[1.75rem] font-bold">{role}</span>
+            <span className="text-neutral mb-3 block text-4xl font-bold tracking-tight md:text-5xl">{t.greeting}</span>
+            <span className="text-accent block text-2xl font-semibold md:text-3xl">{role}</span>
           </h1>
 
-          <h2 className="text-neutral mt-3">
+          <h2 className="text-primary-content mt-4 text-lg leading-relaxed">
             {t.subtitle}
           </h2>
 
-          <div className="mt-6 flex flex-wrap gap-6">
+          <div className="mt-8 flex flex-wrap gap-4">
             <a
               href="#contact"
-              aria-label="Connect with me"
-              className="bg-accent min-w-32 cursor-pointer rounded-lg px-[14px] py-[10px] text-center text-sm font-medium text-[#00071E]"
+              aria-label={t.hireMeAria}
+              className="bg-accent min-w-36 cursor-pointer rounded-lg px-6 py-3 text-center text-sm font-semibold text-[#00071E] transition-all duration-200 hover:opacity-90"
               onClick={() => {
                 if (typeof window !== 'undefined' && window.gtag) {
                   window.gtag('event', 'hire_me_click', {
@@ -58,8 +51,8 @@ const Hero = () => {
             </a>
             <a
               href="https://www.linkedin.com/in/daniel-cok-45a3b6250/"
-              aria-label="View LinkedIn Profile"
-              className="text-neutral bg-secondary cursor-pointer rounded-lg px-[14px] py-[10px] text-sm"
+              aria-label={t.linkedinAria}
+              className="text-neutral border-border cursor-pointer rounded-lg border px-6 py-3 text-sm font-medium transition-all duration-200 hover:border-accent hover:text-accent"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -75,7 +68,7 @@ const Hero = () => {
               fill={true}
               priority={true}
               sizes="(min-width: 1024px) 25.75rem, (min-width: 768px) 20rem, (min-width: 640px) 15rem, 14rem"
-              alt={t.altText || "Daniel Cok - Full-Stack Web Developer, Next.js, React, Slovakia"}
+              alt={t.altText}
               className="object-contain p-7"
             />
             <Ellipse

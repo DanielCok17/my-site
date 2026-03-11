@@ -1,13 +1,14 @@
 {
-  "priority": 3,
-  "title_en": "IT Courses for Kids",
-  "title_sk": "IT kurzy pre deti",
-  "shortDescription_en": "Very popular after-school IT courses for children. Over 1200+ kids have learned programming basics and logical thinking. Note: The website needs an update – the current design is outdated!",
-  "shortDescription_sk": "Veľmi obľúbené IT krúžky pre deti. Viac ako 1200 detí sa naučilo základy programovania a logického myslenia. Poznámka: Web potrebuje redizajn – aktuálny dizajn je zastaraný!",
-  "cover": "/Screenshot 2025-05-17 at 01.53.56.png",
-  "type": "Very Popular",
-  "livePreview": "https://www.mladiprogramatori.sk/",
-  "siteAge": "4+ years",
-  "numberOfStudents": "1200+ children",
-  "visitors": "1200+ children"
+  "priority": 2,
+  "title_en": "BeRelevant - AI Visibility Platform",
+  "title_sk": "BeRelevant - AI Visibility Platforma",
+  "shortDescription_en": "GEO (Generative Engine Optimization) platform that helps brands monitor and optimize visibility in AI search engines like ChatGPT, Perplexity, Claude, Google AI Overviews, and Gemini. Tracks brand mentions, share of voice, and 25+ optimization factors across 50+ countries.",
+  "shortDescription_sk": "GEO (Generative Engine Optimization) platforma, ktorá pomáha značkám monitorovať a optimalizovať viditeľnosť v AI vyhľadávačoch ako ChatGPT, Perplexity, Claude, Google AI Overviews a Gemini. Sleduje zmienky značky, share of voice a 25+ optimalizačných faktorov v 50+ krajinách.",
+  "cover": "/berelevant.png",
+  "type": "AI Platform",
+  "livePreview": "https://berelevant.now/",
+  "siteAge_en": "Coming Q2 2026",
+  "siteAge_sk": "Spustenie Q2 2026",
+  "trust_en": "+47% AI visibility for clients",
+  "trust_sk": "+47% AI viditeľnosť pre klientov"
 }

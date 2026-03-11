@@ -1,11 +1,10 @@
 {
-  "about": "Full-stack web developer. Building modern, scalable, and beautiful web apps.",
+  "about": "AI entrepreneur & full-stack developer. Founder of SmartLex, Prebi, and BeRelevant. Building AI solutions that solve real business problems.",
   "quickLinks": "Quick Links",
   "contact": "Contact",
   "location": "Location",
+  "locationValue": "Nitra, Slovakia",
   "rights": "All rights reserved.",
   "projects": "Projects",
-  "testimonials": "Testimonials",
-  "blogs": "Blogs",
-  "services": "Services"
-} 
+  "career": "Career"
+}

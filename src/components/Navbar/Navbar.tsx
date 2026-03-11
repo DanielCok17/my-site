@@ -26,7 +26,6 @@ const Navbar = () => {
   const navItems = t ? [
     { label: t.home, href: '/' },
     { label: t.projects, href: '/#projects' },
-    { label: t.services, href: '/#services' },
     { label: t.contact, href: '/#contact' },
   ] : []
 
@@ -37,7 +36,7 @@ const Navbar = () => {
           <Link href="/">
             <div className="animate-fade-up text-primary-content relative flex items-center gap-3 transition-all duration-300 md:static">
               <Logo />
-              <span className="text-primary-content">daniel_cok</span>
+              <span className="text-neutral font-semibold tracking-tight">Daniel Cok</span>
             </div>
           </Link>
         </div>
@@ -53,20 +52,20 @@ const Navbar = () => {
         </div>
 
         <ul
-          className={`${isVisible ? 'flex' : 'hidden'} animate-fade-in bg-primary absolute top-16 left-0 z-10 h-dvh w-dvw flex-col md:static md:top-0 md:flex md:h-full md:w-[72%] md:flex-row lg:w-[70%] items-center`}>
+          className={`${isVisible ? 'flex' : 'hidden'} animate-fade-in bg-primary absolute top-16 left-0 z-10 h-dvh w-dvw flex-col md:static md:top-0 md:flex md:h-full md:w-auto md:flex-row items-center gap-1`}>
           {navItems.map(({ label, href }) => (
             <li
               key={href}
               onClick={() => setIsVisible(false)}
-              className="border-border flex items-center border-b px-4 text-2xl md:border-y-0 md:border-e md:text-base md:first:border-s md:last:ml-auto md:last:border-none md:last:px-0 lg:px-8">
+              className="flex items-center px-4 text-2xl md:text-sm lg:px-6">
               <Link
                 href={href}
-                className={`text-primary-content hover:text-neutral w-full py-7 transition-all duration-150 md:py-0 ${pathname === href ? 'text-neutral cursor-text' : ''}`}>
+                className={`text-primary-content hover:text-accent w-full py-7 transition-colors duration-150 md:py-0 ${pathname === href ? 'text-neutral' : ''}`}>
                 {label}
               </Link>
             </li>
           ))}
-          <li className="ml-4">
+          <li className="ml-2">
             <LanguageSwitcher />
           </li>
         </ul>

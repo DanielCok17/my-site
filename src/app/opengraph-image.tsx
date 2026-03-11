@@ -3,7 +3,7 @@ import { ImageResponse } from 'next/og'
 export const runtime = 'edge'
 
 // Image metadata
-export const alt = 'Daniel Cok | Full-Stack Web Developer'
+export const alt = 'Daniel Cok | AI Entrepreneur & Full-Stack Developer'
 
 export const size = {
   width: 1200,
@@ -27,10 +27,10 @@ export default async function Image() {
           padding: '1rem',
         }}>
         <h1 style={{ fontSize: 32, color: '#18f2e5', margin: 0 }}>
-          Daniel Cok | Full-Stack Web Developer in Slovakia
+          Daniel Cok | AI Entrepreneur from Slovakia
         </h1>
         <h2 style={{ fontSize: 40, color: 'white', marginTop: 30 }}>
-          Modern web, AI & legal tech solutions
+          SmartLex · Prebi · BeRelevant — 3 AI platforms solving real problems
         </h2>
       </div>
     ),

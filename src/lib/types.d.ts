@@ -12,11 +12,16 @@ export interface Project {
   numberOfSales?: string
   type: string
   siteAge?: string
+  trust?: string
   // Multilingual fields
   title_sk?: string
   title_en?: string
   shortDescription_sk?: string
   shortDescription_en?: string
+  siteAge_sk?: string
+  siteAge_en?: string
+  trust_sk?: string
+  trust_en?: string
 }
 
 export interface Heading {

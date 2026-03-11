@@ -90,12 +90,10 @@
 
   --background-image-large-glow: url('../assets/images/bg-lg.svg');
   --background-image-small-glow: url('../assets/images/bg-sm.svg');
-  --background-image-skill-gradient: linear-gradient(to right, var(--p), #062b48, var(--p));
 
   --background-position-large-glow-position: 110% 30%;
   --background-position-small-glow-position: 50% 600%;
 
-  --font-fira-code: Fira Code, monospace;
   --font-inter: Inter, sans-serif;
 
   @keyframes fade-in {
@@ -154,11 +152,11 @@ html {
 }
 
 body {
-  font-family: 'Fira Code', monospace;
+  font-family: 'Inter', sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
 
-  @apply bg-primary text-white;
+  @apply bg-primary text-neutral;
 }
 
 .rehype-code-title {

@@ -2,29 +2,29 @@
   "sectionTitle": "Career Timeline",
   "items": [
     {
-      "year": "NOV 2024 - Currently",
-      "title": "Medior developer",
-      "description": "Well code a.s.\nDeveloped the MyHero platform, enabling customers to request personalized greetings. Designed and built the platform using React Native for the mobile frontend and Node.js for the backend, ensuring seamless user experience and efficient content delivery."
+      "year": "2023 - Present",
+      "title": "Founder & CEO - 3 AI Platforms",
+      "description": "Mladí programátori s.r.o. & VAYBR s.r.o.\nFounded and building 3 AI platforms: SmartLex (AI legal assistant used by 150+ lawyers, 91% accuracy), Prebi (AI voice assistant for businesses, 4.8/5 rating), and BeRelevant (GEO platform for AI search visibility, launching Q2 2026). Also running Mladi Programatori - teaching 1200+ kids programming."
+    },
+    {
+      "year": "NOV 2024 - Present",
+      "title": "Full Stack Developer",
+      "description": "onsemi (ON Semiconductor)\nFull-stack development with modern technologies including React, Node.js, and TypeScript."
     },
     {
       "year": "JAN 2024 - NOV 2024",
-      "title": "Medior developer",
-      "description": "Well code a.s.\nDeveloped AI-driven prediction models for sports outcomes, targeting bettors. Built the platform using modern technologies - Next.js/NodeJS + React with TypeScript. https://ai-tips.eu/en"
+      "title": "Medior Developer",
+      "description": "Well code a.s.\nDeveloped AI-driven prediction models and platforms using Next.js, Node.js, React with TypeScript."
     },
     {
       "year": "SEP 2022 - SEP 2023",
-      "title": "Medior full stack developer",
-      "description": "ON Semiconductor Slovakia, a.s., Bratislava, Slovak Republic\nCloud monitoring project using Node.js and React. Responsibilities included designing and developing the backend API with Node.js."
+      "title": "Medior Full Stack Developer",
+      "description": "ON Semiconductor Slovakia, a.s., Bratislava\nCloud monitoring project using Node.js and React. Designed and developed backend API."
     },
     {
-      "year": "NOV 2021 - APR 2022",
-      "title": "Junior full stack developer",
-      "description": "ASData group, s.r.o., Nitra, Slovak Republic\nFull stack developer in PHP, using Laravel framework."
-    },
-    {
-      "year": "OCT 2020 - NOV 2021",
-      "title": "Junior back-end developer",
-      "description": "NIKE Slovakia s. r. o., Bratislava, Slovak Republic\nJunior back-end developer. Use of PHP - Nette, Symfony frameworks."
+      "year": "2020 - 2022",
+      "title": "Junior Developer",
+      "description": "Nike Slovakia & ASData group\nFull-stack development in PHP (Laravel, Nette, Symfony) and JavaScript. Built e-commerce and enterprise solutions."
     },
     {
       "year": "2018 - 2024",
@@ -32,4 +32,4 @@
       "description": "Software Engineering\nSlovak University of Technology in Bratislava, Slovak Republic."
     }
   ]
-} 
+}

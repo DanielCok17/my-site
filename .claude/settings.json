@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/danielcok/PersonalBrand/**)",
+      "Read(//Users/danielcok/**)",
+      "Bash(git -C /Users/danielcok/GEO/geo-fe log --oneline -15)",
+      "Bash(ls -la /Users/danielcok/GEO/geo-fe/src/app/[locale]/\\\\\\(customer\\\\\\)/dashboard/)",
+      "Bash(grep -r \"export default\" /Users/danielcok/GEO/geo-fe/src/app/[locale]/page.tsx)",
+      "Bash(git -C /Users/danielcok/my-site log --oneline -10)",
+      "Bash(git -C /Users/danielcok/GEO/geo-fe log --stat --oneline -5)",
+      "Bash(xargs basename:*)",
+      "Bash(npm run:*)",
+      "Bash(npm outdated:*)",
+      "Bash(npm install:*)",
+      "WebFetch(domain:smartlex.sk)",
+      "WebFetch(domain:prebi.eu)",
+      "WebFetch(domain:berelevant.now)",
+      "Skill(geo-audit)",
+      "Skill(geo-audit:*)",
+      "WebFetch(domain:localhost)"
+    ]
+  }
+}

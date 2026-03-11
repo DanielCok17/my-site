@@ -1,6 +1,5 @@
 {
-  "home": "_home",
-  "projects": "_projects",
-  "services": "_services",
-  "contact": "_contact-me"
-} 
+  "home": "Home",
+  "projects": "Projects",
+  "contact": "Contact"
+}

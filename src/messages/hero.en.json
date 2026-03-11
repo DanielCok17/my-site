@@ -1,12 +1,15 @@
 {
   "greeting": "Hi - I'm Daniel Cok",
-  "role": ["FULLSTACK DEVELOPER", "SLOVAK HACKER", "SOLOPRENEUR"],
-  "subtitle": "Crafting innovative solutions to solve real-world problems",
-  "hireMe": "Hire Me",
+  "role": ["AI ENTREPRENEUR", "FULLSTACK DEVELOPER", "FOUNDER OF 3 AI PLATFORMS"],
+  "subtitle": "Building SmartLex, Prebi & BeRelevant - 3 AI platforms solving real problems for businesses across Slovakia and beyond",
+  "hireMe": "Work With Me",
   "linkedin": "LinkedIn Profile",
+  "altText": "Daniel Cok - AI Entrepreneur, Slovakia",
+  "hireMeAria": "Connect with me",
+  "linkedinAria": "View LinkedIn Profile",
   "selectTheme": "Select theme",
   "themeLight": "Light",
   "themeDark": "Dark",
   "themeAqua": "Aqua",
   "themeRetro": "Retro"
-} 
+}

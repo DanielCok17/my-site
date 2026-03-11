@@ -1,0 +1,67 @@
+# Daniel Cok - AI Entrepreneur & Full-Stack Developer
+
+> AI entrepreneur from Slovakia building 3 AI platforms: SmartLex, Prebi, and BeRelevant. Also teaching 1200+ kids to code through Mladi Programatori.
+
+## About Daniel Cok
+
+Daniel Cok is a full-stack web developer and AI entrepreneur based in Slovakia (Nitra/Bratislava). He is the founder of 3 AI platforms, each targeting a different market segment. He graduated from FIIT STU (Faculty of Informatics and Information Technologies, Slovak University of Technology in Bratislava) with a degree in Software Engineering.
+
+## AI Platforms
+
+### SmartLex - AI Legal Assistant
+- Website: https://smartlex.sk
+- AI assistant for Slovak lawyers and legal teams
+- Analyzes legal questions and identifies relevant laws and case law in seconds
+- Database: 25,000+ laws, 30,000+ court decisions
+- Accuracy: 91% (validated by lawyers)
+- Users: 150+ legal professionals across Slovakia
+- Features: Interactive legal chat, contract generation, document analysis
+- GDPR compliant, data stored exclusively in EU
+- Company: Mladi programatori s.r.o.
+
+### Prebi - AI Voice Assistant
+- Website: https://prebi.eu
+- AI voice assistant that answers phone calls for businesses 24/7
+- Handles reservations, customer inquiries, and complex routing
+- Supports: Phone, WhatsApp, SMS, Email
+- Rating: 4.8/5 from 47 reviews
+- Markets: Slovakia and Czech Republic
+- Industries: Salons, dental clinics, restaurants, fitness centers, real estate, auto services
+- Results: 85%+ occupancy rates, 30% reduction in no-shows
+- Company: Mladi programatori s.r.o.
+
+### BeRelevant - AI Visibility Platform
+- Website: https://berelevant.now
+- GEO (Generative Engine Optimization) platform
+- Helps brands monitor and optimize visibility in AI search engines
+- Supported AI platforms: ChatGPT, Perplexity, Claude, Google AI Overviews, Gemini, Grok
+- Features: AI Visibility Monitoring, Share of Voice Analysis, GEO Audit (25+ factors), Technical Optimization, Competitive Intelligence
+- Monitoring in 50+ countries with localized results
+- Status: Launching Q2 2026 (currently waitlist)
+- Company: VAYBR s.r.o.
+
+## Education Initiative
+
+### Mladi Programatori
+- Website: https://www.mladiprogramatori.sk
+- Teaching kids programming (Scratch, Python) and logical thinking
+- 1200+ children taught across Slovakia
+- Company: Mladi programatori s.r.o.
+
+## Technical Skills
+- Frontend: React, Next.js, TypeScript, Tailwind CSS
+- Backend: Node.js, Express, Go
+- Databases: MongoDB, QdrantDB, Prisma ORM, Elasticsearch
+- AI/LLM: RAG (Retrieval-Augmented Generation), LangChain, MCP, Agent workflows
+- Other: Kotlin, Python, C#
+
+## Contact
+- Website: https://danielcok.com
+- LinkedIn: https://linkedin.com/in/daniel-cok-45a3b6250
+- GitHub: https://github.com/DanielCok17
+- Instagram: https://instagram.com/daniel.cok
+- Email: cokydano@gmail.com
+
+## Companies
+- Mladi programatori s.r.o. (SmartLex, Prebi, Mladi Programatori)
+- VAYBR s.r.o. (BeRelevant)
